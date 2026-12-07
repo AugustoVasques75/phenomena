@@ -22,6 +22,5 @@ These instructions apply to the entire repository unless a more specific `AGENTS
 
 ## Documentation
 
-- Follow the instructions in `docs/AGENTS.md` when creating or modifying documentation under `docs/`.
-- Use the existing documentation templates where applicable.
+- Keep documentation limited to verified implementation details and explicitly established decisions.
 - Distinguish confirmed decisions from proposals, assumptions, and unresolved questions.
