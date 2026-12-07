@@ -17,6 +17,7 @@ These instructions apply to the entire repository unless a more specific `AGENTS
 - Avoid introducing abstractions or directory structures without a concrete need.
 - Keep changes focused on the requested task.
 - Update relevant documentation when changing documented contracts or established behavior.
+- Follow `docs/development/COMMIT_CONVENTIONS.md` when creating commit messages.
 - Do not claim that commands, tests, builds, or local changes were performed unless they were actually executed.
 
 ## Documentation
