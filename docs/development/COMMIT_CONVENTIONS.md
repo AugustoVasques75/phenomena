@@ -27,18 +27,18 @@ Conventional Commits does not define a closed vocabulary of types. Contributors 
 
 The following are suggestions, not an exhaustive list or an allowlist:
 
-| Suggested type | Typical use |
-|---|---|
-| `feat` | Introduces a capability |
-| `fix` | Corrects a defect |
-| `refactor` | Restructures code without intending to change its behavior |
-| `perf` | Improves performance |
-| `test` | Adds or changes tests |
-| `docs` | Changes documentation |
-| `build` | Changes build tooling or dependencies |
-| `ci` | Changes continuous integration configuration |
-| `chore` | Performs maintenance that does not fit a more specific type |
-| `style` | Makes formatting-only changes without changing meaning |
+| Suggested type | Typical use                                                   |
+| -------------- | ------------------------------------------------------------- |
+| `feat`         | Introduces a capability                                       |
+| `fix`          | Corrects a defect                                             |
+| `refactor`     | Restructures code without intending to change its behavior    |
+| `perf`         | Improves performance                                          |
+| `test`         | Adds or changes tests                                         |
+| `docs`         | Changes documentation                                         |
+| `build`        | Changes build tooling or dependencies                         |
+| `ci`           | Changes continuous integration configuration                  |
+| `chore`        | Performs maintenance that does not fit a more specific type  |
+| `style`        | Makes formatting-only changes without changing meaning       |
 
 Other types are equally acceptable when they communicate the change more precisely. Do not force a change into one of the examples when another type is more appropriate. Prefer consistent terminology for recurring kinds of work.
 
