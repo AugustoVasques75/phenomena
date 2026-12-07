@@ -52,13 +52,13 @@ The original typeface has not been identified. The description records the visib
 
 The following values are approximate visual references, not a definitive colorimetric extraction.
 
-| Color | Approximate Hex | Application |
-|---|---|---|
-| Near-black | `#050608` | Background |
-| Cyan | `#00CFEA` | Symbol and illumination |
-| Deep blue | `#006B9E` | Volume and shadows |
-| Warm ivory | `#F5F0E6` | Symbol and wordmark |
-| Blue-gray | `#747B87` | Intermediate tones |
+| Color      | Approximate Hex | Application             |
+| ---------- | --------------- | ----------------------- |
+| Near-black | `#050608`       | Background              |
+| Cyan       | `#00CFEA`       | Symbol and illumination |
+| Deep blue  | `#006B9E`       | Volume and shadows      |
+| Warm ivory | `#F5F0E6`       | Symbol and wordmark     |
+| Blue-gray  | `#747B87`       | Intermediate tones      |
 
 ### 6. Source and Reconstruction Limitations
 
