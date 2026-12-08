@@ -1,26 +1,6 @@
 # Instructions for AI Agents
 
-These instructions apply to the entire repository unless a more specific `AGENTS.md` adds or overrides guidance for its directory.
-
-## Before Making Changes
-
-- Read `README.md` to understand the project purpose and repository conventions.
-- Read the relevant directory-level README and `AGENTS.md` files before modifying files in that area.
-- Consult existing documentation and architectural decisions before proposing or making structural changes.
-- Inspect the existing implementation before describing its behavior or changing its contracts.
-
-## Project Conventions
-
-- Preserve established architectural decisions and invariants.
-- Do not invent requirements, undocumented behavior, or implementation details.
-- Keep domain and processing logic independent from the React presentation layer.
-- Avoid introducing abstractions or directory structures without a concrete need.
-- Keep changes focused on the requested task.
-- Update relevant documentation when changing documented contracts or established behavior.
-- Follow `docs/development/COMMIT_CONVENTIONS.md` when creating commit messages.
-- Do not claim that commands, tests, builds, or local changes were performed unless they were actually executed.
-
-## Documentation
-
-- Keep documentation limited to verified implementation details and explicitly established decisions.
-- Distinguish confirmed decisions from proposals, assumptions, and unresolved questions.
+- Inspect the relevant code before changing it.
+- Preserve useful existing architecture and conventions; avoid unnecessary abstractions and documentation.
+- Keep changes focused and run relevant checks when practical.
+- Never claim to have run commands or tests that were not executed.
